@@ -7531,7 +7531,21 @@ main {
   transform-origin: center center;
   will-change: transform;
 }
+</style><style>
+/* fix 10: ``` code blocks inside markdown cells */
+.reveal .jp-RenderedHTMLCommon pre{
+  background-color: rgba(255,255,255,0.08) !important;
+  color: #EEEEEE !important;
+  border: 1px solid rgba(255,255,255,0.2);
+  border-radius: 4px;
+  padding: 0.5em 0.8em;
+}
+.reveal .jp-RenderedHTMLCommon pre code{
+  background: transparent !important;
+  color: #EEEEEE !important;
+}
 </style>
+
 </head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <main>
